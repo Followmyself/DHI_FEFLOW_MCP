@@ -1,0 +1,19 @@
+{
+    "server": {
+        "name": "FEFLOW MCP 服务器",
+        "version": "1.0.0"
+    },
+    "feflow": {
+        "root": "D:\\专业软件",
+        "bin_dir": "D:\\专业软件\\bin64",
+        "executable": "D:\\专业软件\\bin64\\feflow75q.exe",
+        "python_bridge": "D:\\anaconda\\envs\\pytorch\\python.exe",
+        "startup_wait_time": 10,
+        "command_timeout": 30,
+        "encoding": "utf-8"
+    },
+    "output": {
+        "directory": "./output",
+        "default_filename": "feflow_model.fem"
+    }
+}

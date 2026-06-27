@@ -1,0 +1,14 @@
+{
+    "mcpServers": {
+        "FEFLOW": {
+            "command": "D:\\anaconda\\python.exe",
+            "args": [
+                "C:\\Users\\温涛\\Desktop\\FEFLOW_MCP\\server.py"
+            ],
+            "env": {
+                "FEFLOW75_ROOT": "D:\\专业软件",
+                "PYTHONIOENCODING": "utf-8"
+            }
+        }
+    }
+}

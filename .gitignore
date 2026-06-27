@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+
+# 环境变量
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# 日志
+*.log
+
+# MCP 输出
+output/
+
+# OS
+.DS_Store
+Thumbs.db
